@@ -51,8 +51,8 @@ body {
    ===================================== */
 
 .book img {
-    width: 100%;  /* 圖片寬度填滿容器 */
-    height: 100%; /* 圖片高度填滿容器 */
+    width: 105%;  /* 圖片寬度填滿容器 */
+    height: 105%; /* 圖片高度填滿容器 */
 
     object-fit: contain;
     /* 保持圖片原始比例，完整顯示圖片 */
@@ -67,7 +67,7 @@ body {
     position: absolute;
     /* 使用絕對定位，以 .book 作為參考 */
 
-    top: 50%;
+    top: 75%;
     /* 書名上緣移至容器高度的 50% */
 
     left: 0;
@@ -82,7 +82,9 @@ body {
     text-align: center;
     /* 文字水平置中 */
 
-    color: red; /* 文字顏色：紅色 */
+	left: 2.5%;
+
+    color: #EBD8A5; /* 文字顏色：黑色 */
 
     font-size: 18px; /* 字體大小：18px */
 
