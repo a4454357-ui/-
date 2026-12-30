@@ -1,0 +1,111 @@
+
+/* 基本設定 */
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    /*background: linear-gradient(
+        to bottom,/*16進位顏色*/
+        #29233D,
+        #211C35
+    )*/;
+}
+
+/* 左上角角色框 */
+.character-card {
+    position: absolute;
+    top: 3%;
+    left: 3%;
+    width: 24%; 
+    max-width: 375px;
+    text-align: center;
+}
+
+/* 圖片區域 */
+.character-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border: 2px solid #888;
+    box-sizing: border-box;
+    overflow: hidden;
+    background-color: white;
+    object-fit: contain;
+}
+
+/* 角色圖片 */
+.character-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 角色名字 */
+.character-name {
+    margin-top: 10px;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* 回門口按鈕 */
+.back-button {
+    position: fixed;
+    bottom: 40px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+/* 右上角文字框 */
+.text-box {
+    position: absolute;
+    top: 3%;
+    right: 3%;
+
+    display: inline-block;
+    width: fit-content;
+    max-width: 40%;
+
+    padding: 12px 18px;
+    box-sizing: border-box;
+
+    border: 2px solid #888;
+    border-radius: 8px;
+
+    font-size: 18px;
+    color: black;
+    background-color: white;
+
+    overflow-wrap: anywhere;
+}
+
+/* 左下角文字框 */
+.text1-box {
+    position: absolute;
+    top: 45%;
+    left: 9.5%;
+
+    display: inline-block;
+    width: fit-content;
+    max-width: 40%;
+
+    padding: 12px 18px;
+    box-sizing: border-box;
+
+    border: 2px solid #888;
+    border-radius: 8px;
+
+    font-size: 18px;
+    color: black;
+    background-color: white;
+
+    overflow-wrap: anywhere;
+}
+
+.back-button button {
+    width: 70px;
+    height: 25px;
+    font-size: 15px;
+}
