@@ -1,0 +1,52 @@
+
+/* =====================================
+   全域頁面設定
+   ===================================== */
+
+body {
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* =====================================
+   書庫按鈕位置與外觀
+   ===================================== */
+
+.書庫按鈕 {
+    position: absolute; /* 使用絕對定位 */
+
+    left: 50%; /* 左邊緣位於 50% */
+    top: 20%;  /* 上邊緣位於 20% */
+    transform: translate(-50%,-80%);/*向左移動寬度50%,像上移動高度80%*/
+
+    width: 200px;  /* 按鈕寬度 */
+    height: 100px; /* 按鈕高度 */
+
+    font-size: 30px; /* 文字大小 */
+}
+/*transform: translate上下左右,translateX左右,translateY上下*/
+.房間按鈕 {
+    position: absolute;
+    left: 50%;
+    top: 68%;
+    transform: translate(-50%, -50%);
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: min(88vw, 760px);
+    gap: clamp(8px, 2.5vw, 32px);
+}
+
+.房間按鈕 a {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+}
+
+.房間按鈕 img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
